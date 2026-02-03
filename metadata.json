@@ -1,0 +1,5 @@
+
+{
+  "name": "TestNet Wallet",
+  "description": "A secure, test-only crypto wallet simulator for demonstrating transfers, balance tracking, and transaction history without real funds or blockchain interaction."
+}
