@@ -6,7 +6,8 @@ Framework: FastAPI
 Setup:
 1. pip install fastapi uvicorn pydantic
 0. pip install email-validator
-2. uvicorn backend:app --reload
+2. uvicorn backend:app --host 0.0.0.0 --port 8000 --reload
+update backend to use network react is being served on 
 """
 
 from fastapi import FastAPI, HTTPException

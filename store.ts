@@ -6,7 +6,7 @@
 
 import { User, Wallet, Transaction, ApiResponse } from './types';
 
-const API_BASE_URL = 'http://127.0.0.1:8000';
+const API_BASE_URL = 'http://192.168.0.165:8000';
 
 const apiFetch = async <T>(endpoint: string, options?: RequestInit): Promise<ApiResponse<T>> => {
   try {
