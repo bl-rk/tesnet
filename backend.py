@@ -5,6 +5,7 @@ Framework: FastAPI
 
 Setup:
 1. pip install fastapi uvicorn pydantic
+0. pip install email-validator
 2. uvicorn backend:app --reload
 """
 
